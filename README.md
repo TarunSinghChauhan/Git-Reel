@@ -4,6 +4,8 @@ Your GitHub year as a story, with a soundtrack built from your commit calendar.
 
 Type a username. You get a short story of the year (commits, streak, best month, best day, stars, languages), a track generated from your weekly commits, and a downloadable share card with your real contribution graph.
 
+If you like it, [star the repo](https://github.com/TarunSinghChauhan/Git-Reel).
+
 Built by [Tarun](https://tarunchauhan.vercel.app/) · [GitHub](https://github.com/TarunSinghChauhan) · [LinkedIn](https://www.linkedin.com/in/tarunchauhanml/)
 
 ## Run it
